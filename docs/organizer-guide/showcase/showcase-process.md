@@ -1,12 +1,12 @@
 # Write the Docs showcase process
 
-Each month, the newsletter includes hand-picked work from the Community Showcase. Similar to how Slack conversations are suggested for the newsletter, the Community Showcase section features content that community members have nominated themselves or on behalf of others, via our [nomination process](/showcase/).
+Each quarter, the newsletter includes hand-picked work from the Community Showcase. Similar to how Slack conversations are suggested for the newsletter, the Community Showcase section features content that community members have nominated themselves or on behalf of others, via our [nomination process](/showcase/).
 
 This doc explains how to gather and select Community Showcase work for publication in the newsletter.
 
-## Collect submissions (throughout the month)
+## Collect submissions (throughout the quarter)
 
-- **Check the form submissions**. Nominations come in via the Community Showcase form, landing in a shared spreadsheet. Keep an eye on it throughout the month rather than leaving it all to the final week. Use the same spreadsheet and filter the view to the relevant time period.
+- **Check the form submissions**. Nominations come in via the Community Showcase form, landing in a shared spreadsheet. Keep an eye on it throughout the quarter rather than leaving it all to the final week. Use the same spreadsheet and filter the view to the relevant time period.
 - **Check the #showcase-slushpile channel**. People can respond to posts in the #community-showcase channel with the :showcase-this: emoji. The 'Reacji Channeler' plug-in automatically sends tagged posts to the #showcase-slushpile channel. Posts must have a minimum of 3 reactions to be nominated.
 
 ## Review and rate submissions (1-2 weeks before shipping)
