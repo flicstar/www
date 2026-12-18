@@ -1,6 +1,6 @@
 # Showcase editorial guidelines
 
-Each month, the newsletter includes the [Community Showcase](/showcase/): an editor-picked selection of work nominated by the community. It means people don't have to dig for quality articles across multiple channels or scroll endlessly through their newsfeed.
+Each quarter, the newsletter includes the [Community Showcase](/showcase/): an editor-picked selection of work nominated by the community. It means people don't have to dig for quality articles across multiple channels or scroll endlessly through their newsfeed.
 
 Not everything nominated gets featured, and that's the point. Being chosen should mean something.
 
